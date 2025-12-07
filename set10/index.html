@@ -1,0 +1,32 @@
+<html>
+<head>
+  <title>Pizza Order Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Pizza Order Form</h2>
+
+<form id="pizzaForm">
+  <label>Name:<input type="text" name="name" required></label>
+  <label>Email:<input type="email" name="email" required></label>
+  <label>Phone:<input type="tel" name="phone" required></label>
+
+  <label>Pizza Size:
+    <select name="size">
+      <option>Small</option>
+      <option>Medium</option>
+      <option>Large</option>
+    </select>
+  </label>
+
+  <label>Toppings:</label>
+  <label><input type="checkbox" name="topping" value="Cheese"> Cheese</label>
+  <label><input type="checkbox" name="topping" value="Pepperoni"> Pepperoni</label>
+
+  <button type="submit">Place Order</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
